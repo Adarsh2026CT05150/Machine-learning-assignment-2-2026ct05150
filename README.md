@@ -69,10 +69,10 @@ Precision, recall and F1: minority (positive) class for binary data, weighted av
 ## Observations
 | ML Model Name | Observation about model performance |
 |---|---|
-| Logistic Regression | TODO: write your observation |
-| Decision Tree | TODO: write your observation |
-| kNN | TODO: write your observation |
-| Naive Bayes | TODO: write your observation |
-| Random Forest (Ensemble) | TODO: write your observation |
-| Overall Winner for your dataset? | TODO: name it and justify using the metrics |
+| Logistic Regression |  Logistic Regression provides a strong baseline classification model. Its performance across Accuracy, Precision, Recall, F1, AUC, and MCC indicates how well a relatively simple linear decision boundary can separate the classes. If its scores are close to the more complex models, the dataset can likely be modeled effectively without excessive complexity. |
+| Decision Tree | Decision Tree captures nonlinear relationships between the input features and target. The configured max_depth=10 and min_samples_leaf=5 help control overfitting and improve generalization on unseen test data  |
+| kNN | kNN classifies records based on their nearest observations. StandardScaler is applied during preprocessing, making the distance-based classification more reliable. Its performance indicates how well similar records belong to the same target class.  |
+| Naive Bayes | Naive Bayes is a fast probabilistic classifier and provides a useful benchmark against the other models. Its performance may be affected when features are strongly dependent because the algorithm assumes conditional independence among features. |
+| Random Forest (Ensemble) |  Random Forest combines 200 decision trees and can effectively capture complex and nonlinear relationships. The ensemble approach generally provides better robustness and reduces the overfitting risk associated with an individual Decision Tree |
+| Overall Winner for your dataset? | The overall winner is determined using the model's average ranking across Accuracy, AUC, Precision, Recall, F1-score, and MCC. The model displayed as Best overall model after executing the notebook should be reported as the final winner. For an imbalanced dataset, F1-score and MCC are particularly useful alongside Accuracy when evaluating the final model.  |
 
